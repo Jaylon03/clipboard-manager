@@ -110,15 +110,19 @@ def monitor_clipboard(treeview):
                         break
                 
                 if existing_index is not None:
+                    if existing_index == len(history) - 1:
+                        continue
+                    
+                    existing_item = history[existing_index]
                     del history[existing_index]
+                    history.append(existing_item)
                 else:
                     print(f"Added to history: {text[:50]}...")
-                
-                history.append({
-                    'id': len(history) + 1,
-                    'content': text,
-                    'timestamp': format_time(current_time)
-                })
+                    history.append({
+                        'id': len(history) + 1,
+                        'content': text,
+                        'timestamp': format_time(current_time)
+                    })
                 
                 last_clipboard_change_time = current_time
                 
