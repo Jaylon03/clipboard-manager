@@ -85,8 +85,52 @@ https://meetchances.feishu.cn/wiki/ADsKwo4Q2i35l5klz3UcGa80n2g
 ---
 
 ## Entry #10
-- Time: 2026-04-16 15:32:33
+- Time: 2026-04-16 15:39:03
 - Length: 155 characters
 
 ### Content
 .2425987143834336:0dad6f6eabcabff3cff08505cf612f9d_69e088cb63d0eba0f0832e69.69e08de663d0eba0f0832ee6.69e08de57078ffe4eeba4981:Trae CN.T(2026/4/16 15:21:10)
+
+---
+
+## Entry #11
+- Time: 2026-04-16 15:39:09
+- Length: 420 characters
+
+### Content
+| 步骤 | 命令 | 说明 |
+|------|------|------|
+| 1 | `git rev-parse --git-dir` | 检查是否为 Git 仓库 |
+| 2 | `git checkout -b branch-YYYYMMDD_HHMMSS` | 创建并切换到新分支 |
+| 3 | `gh auth status` | 检查 GitHub CLI 认证状态 |
+| 4 | `git add .` | 添加所有更改 |
+| 5 | `git commit -m <Session ID>` | 提交更改 |
+| 6 | `git push -u origin branch-YYYYMMDD_HHMMSS` | 推送到远程仓库 |
+| 7 | `gh pr create --title <Session ID> --body <branchName>` | 创建 Pull Request |
+
+---
+
+## Entry #12
+- Time: 2026-04-16 15:40:43
+- Length: 43 characters
+
+### Content
+| 5 | `git commit -m <Session ID>` | 提交更改 |
+
+---
+
+## Entry #13
+- Time: 2026-04-16 15:49:44
+- Length: 60 characters
+
+### Content
+| 2 | `git checkout -b branch-YYYYMMDD_HHMMSS` | 创建并切换到新分支 |
+
+---
+
+## Entry #14
+- Time: 2026-04-16 15:52:20
+- Length: 20 characters
+
+### Content
+打包 VSIX 文件，版本是 1.0.2
